@@ -1,0 +1,6 @@
+*.o
+*.elf
+*.cdi
+*.img
+build/
+__pycache__/
